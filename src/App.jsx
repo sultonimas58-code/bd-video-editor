@@ -4,7 +4,7 @@ import {
   FileImage, FileVideo, FolderOpen, Gauge, GripVertical, Image as ImageIcon, Layers3,
   Maximize2, Menu, Minus, MonitorPlay, MoreHorizontal, Music2, PanelLeft, PanelRight,
   Pause, Play, Plus, Redo2, RotateCcw, Save, Scissors, Search, Settings2, Sparkles,
-  Square, Trash2, Type, Undo2, Upload, Video, Volume2, WandSparkles, X, ZoomIn, ZoomOut
+  SlidersHorizontal, Square, Trash2, Type, Undo2, Upload, Video, Volume2, WandSparkles, X, ZoomIn, ZoomOut
 } from 'lucide-react';
 import { FFmpeg } from '@ffmpeg/ffmpeg';
 import { fetchFile, toBlobURL } from '@ffmpeg/util';
